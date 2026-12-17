@@ -12,6 +12,7 @@ __pycache__/
 *.backup.*
 *.tmp
 temp_frames/
+_old_resume_backup/
 
 # OS metadata
 .DS_Store

@@ -10,7 +10,8 @@
       "**/node_modules/**",
       "scripts/**",
       "README.md",
-      "RESUME.md"
+      "RESUME.md",
+      "_old_resume_backup/**"
     ],
     "headers": [
       {

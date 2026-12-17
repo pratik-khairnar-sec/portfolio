@@ -1,6 +1,6 @@
 # 🛡️ Pratik Khairnar — Executive Cybersecurity Portfolio & Showcase
 
-> **Penetration Testing Intern (VAPT) @ Cyber Warfare Intelligence Lab (CWIL) • Certified Ethical Hacker (CEH v13) • Offensive Security Tool Architect**  
+> **Web Penetration Tester (VAPT) • Certified Ethical Hacker (CEH v13) • Offensive Security Tool Architect**  
 > Grounded in real-world evidentiary digital forensics, Burp Suite Montoya API engineering, and automated authorization flaw detection.
 
 <p align="center">
@@ -30,13 +30,11 @@
 
 ## 🛡️ Professional Security Operations & Experience
 
-* **Penetration Testing Intern (VAPT) — Cyber Warfare Intelligence Lab (OPC) Private Limited** *(1 Nov 2026 – 17 Apr 2027 • Remote • Ref: CWIL/INT/2026/VAPT/0001)*:
-  * Perform web application and network vulnerability assessments on CWIL lab environments and authorised client scopes.
-  * Map findings to the **OWASP Top 10** and rate them with **CVSS v3.1** severity metrics.
-  * Manually verify automated scanner output from **Burp Suite**, **Nmap**, **Nessus/OpenVAS**, **OWASP ZAP**, and **SQLMap** to eliminate false positives.
-  * Write clear, reproducible findings with actionable remediation guidance adhering to professional client-delivery standard.
-  * Support senior testers during authorised engagements and retests following strict Rules of Engagement (RoE).
-  * Verification reference: `CWIL/INT/2026/VAPT/0001` (verifiable at [verify.cwil.in](https://verify.cwil.in)).
+* **Penetration Testing Intern (VAPT) — Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.** *(Nov 2026 – Dec 2026)*:
+  * **Web & API Security Testing:** Performed manual testing of authorised web applications, APIs and networks for OWASP Top 10 flaws: injection, broken authentication, access control (IDOR/BOLA), XSS, SSRF and security misconfiguration.
+  * **Recon & Scanning:** Mapped attack surface and entry points using **Nmap**, **Nessus/OpenVAS**, **OWASP ZAP** and **Burp Suite**.
+  * **Verification & Reporting:** Validated scanner findings, removed false positives and proved impact with reproducible PoCs (**Burp Suite**, **SQLMap**, custom scripts); rated with **CVSS v3.1**, mapped to **OWASP Top 10**, reported with evidence and remediation.
+  * **Retesting & Collaboration:** Supported senior testers, retested fixes to confirm closure and stayed within scope and RoE.
 
 * **Cyber Crime Intern — Cyber Police Station, Nashik Police Commissionerate** *(Jan 2026 – May 2026)*:
   * Investigated **15+ live cybercrime and financial fraud cases** under senior officers.

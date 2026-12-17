@@ -13,11 +13,11 @@ CEH v13-certified final-year B.Tech (Cyber Security & Forensics, CGPA 7.42/10) f
 ## PROFESSIONAL EXPERIENCE
 
 ### **Penetration Testing Intern (VAPT)** | Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.
-*Nov 2026 – Present*
-* **Web & API Security Testing:** Perform manual testing of authorised web applications, APIs and networks for OWASP Top 10 flaws: injection, broken authentication, access control (IDOR/BOLA), XSS, SSRF and security misconfiguration.
-* **Recon & Scanning:** Map attack surface and entry points using Nmap, Nessus/OpenVAS, OWASP ZAP and Burp Suite.
-* **Verification & Reporting:** Manually validate scanner findings, remove false positives and prove impact with reproducible PoCs (Burp Suite, SQLMap, custom scripts); rate with CVSS v3.1, map to OWASP Top 10 and report with evidence and remediation.
-* **Retesting & Collaboration:** Support senior testers, retest fixes to confirm closure and follow scope and rules of engagement.
+*Nov 2026 – Dec 2026*
+* **Web & API Security Testing:** Performed manual testing of authorised web applications, APIs and networks for OWASP Top 10 flaws: injection, broken authentication, access control (IDOR/BOLA), XSS, SSRF and security misconfiguration.
+* **Recon & Scanning:** Mapped attack surface and entry points using Nmap, Nessus/OpenVAS, OWASP ZAP and Burp Suite.
+* **Verification & Reporting:** Validated scanner findings, removed false positives and proved impact with reproducible PoCs (Burp Suite, SQLMap, custom scripts); rated with CVSS v3.1, mapped to OWASP Top 10, reported with evidence and remediation.
+* **Retesting & Collaboration:** Supported senior testers, retested fixes to confirm closure and stayed within scope and RoE.
 
 ### **Cyber Crime & Digital Forensics Intern** | Cyber Police Station, Nashik Police Commissionerate
 *Jan 2026 – May 2026*

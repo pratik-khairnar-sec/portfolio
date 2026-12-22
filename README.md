@@ -24,7 +24,7 @@
 |---|---|---|
 | **Certified Ethical Hacker (CEH v13)** | **EC-Council** | Verified Credential • Exam ID: `ECC8042517936` • ANSI/ISO/IEC 17024 Accredited • Web/API VAPT, Threat Intelligence, Exploit Mitigation |
 | **Cisco Certified Network Associate (CCNA)** | **Cisco Networking Academy** | Enterprise Routing, Switching, TCP/IP Mechanics, IPv4/IPv6 Subnetting, ACLs & Packet Dissection |
-| **B.Tech CSE (Cyber Security & Forensics)** | **Sandip University, Nashik** | 2023 — 2027 • **CGPA: 7.42 / 10** • Core: Application Security, Cryptography, Secure SDLC, Digital Forensics |
+| **B.Tech CSE (Cyber Security & Forensics)** | **Sandip University, Nashik** | 2023 — 2027 • **Semester 6 GPA: 7.42 / 10** • Core: Application Security, Cryptography, Secure SDLC, Digital Forensics |
 
 ---
 

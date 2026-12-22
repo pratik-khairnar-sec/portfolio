@@ -6,7 +6,7 @@ Pune, Maharashtra, India | +91 87999 81052 | pratik.khairnar.sec@gmail.com
 ---
 
 ## PROFESSIONAL SUMMARY
-CEH v13-certified final-year B.Tech (Cyber Security & Forensics, CGPA 7.42/10) focused on manual web application and REST/GraphQL API VAPT, backed by custom offensive tooling: Burp Montoya API extensions (Java 17/21) and statistical blind-SQLi and headless-browser XSS engines (Python). Handled evidence on 15+ live cybercrime and multi-lakh financial fraud cases with the Nashik Police Cyber Cell under ISO/IEC 27037. Reports follow OWASP Top 10, WSTG v4.2, ASVS v4.0 and CVSS v3.1, with deterministic PoCs.
+CEH v13-certified final-year B.Tech (Cyber Security & Forensics, Semester 6 GPA 7.42/10) focused on manual web application and REST/GraphQL API VAPT, backed by custom offensive tooling: Burp Montoya API extensions (Java 17/21) and statistical blind-SQLi and headless-browser XSS engines (Python). Handled evidence on 15+ live cybercrime and multi-lakh financial fraud cases with the Nashik Police Cyber Cell under ISO/IEC 27037. Reports follow OWASP Top 10, WSTG v4.2, ASVS v4.0 and CVSS v3.1, with deterministic PoCs.
 
 ---
 
@@ -48,7 +48,7 @@ CEH v13-certified final-year B.Tech (Cyber Security & Forensics, CGPA 7.42/10) f
 ---
 
 ## EDUCATION
-* **B.Tech, CSE (Cyber Security & Forensics)** | Sandip University, Nashik, Maharashtra | **CGPA: 7.42/10** *(2023 – 2027)*  
+* **B.Tech, CSE (Cyber Security & Forensics)** | Sandip University, Nashik, Maharashtra | **Semester 6 GPA: 7.42/10** *(2023 – 2027)*  
   *Relevant Coursework:* Application Security & VAPT, Digital Forensics, Network Defense, Cryptography, Reverse Engineering, SSDLC, Computer Networks, Operating Systems, Database Management Systems, Web Technologies
 
 ---

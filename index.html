@@ -4330,7 +4330,7 @@
       const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=pratik.khairnar.sec@gmail.com&su=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
       const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=pratik.khairnar.sec@gmail.com&subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
       const mailtoUrl = `mailto:pratik.khairnar.sec@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
-      const waUrl = `https://wa.me/918799981052?text=${encodeURIComponent('Hi Pratik, I just submitted an inquiry on your portfolio regarding: ' + subject)}`;
+      const waUrl = `https://wa.me/918799981052?text=${encodeURIComponent('Hi Pratik, I’m contacting you about ' + subject)}`;
 
       try {
         let endpoint = "https://formsubmit.co/ajax/pratik.khairnar.sec@gmail.com";
@@ -4370,7 +4370,7 @@
 
         const data = await response.json().catch(() => ({}));
 
-        if (response.ok || (data && (data.success === true || data.success === "true"))) {
+        if (response.ok && (data?.success === true || data?.success === "true")) {
           // Success! Reset form fields cleanly
           const contactForm = document.getElementById('contactForm');
           if (contactForm) contactForm.reset();
@@ -4390,7 +4390,7 @@
               <i class="fas fa-check-circle text-success mr-3" style="font-size: 1.9rem;"></i>
               <div>
                 <strong style="font-size: 1.05rem; color: #34d399;">Inquiry Transmitted Successfully!</strong><br>
-                <span class="small" style="color: #cbd5e1;">Delivered directly to Pratik's priority inbox.</span>
+                <span class="small" style="color: #cbd5e1;">The contact service accepted your message.</span>
               </div>
             </div>
             <p class="small mb-3" style="color: #94a3b8; line-height: 1.55;">
@@ -4403,10 +4403,9 @@
             </div>
           `;
         } else {
-          throw new Error(data.message || 'Dispatch error');
+          throw new Error(data?.message || 'Submission unconfirmed');
         }
       } catch (err) {
-        // Fallback UI ONLY IF network or adblocker blocks API
         toast.className = 'alert alert-warning mt-3 text-left p-3';
         toast.style.background = 'rgba(245, 158, 11, 0.12)';
         toast.style.border = '1px solid rgba(245, 158, 11, 0.4)';
@@ -4417,12 +4416,12 @@
           <div class="d-flex align-items-center mb-2">
             <i class="fas fa-exclamation-triangle text-warning mr-3" style="font-size: 1.8rem;"></i>
             <div>
-              <strong style="font-size: 1.02rem; color: #fbbf24;">Direct Dispatch Blocked by Browser/Network</strong><br>
-              <span class="small" style="color: #cbd5e1;">Your message has been preserved. Choose a 1-click option below:</span>
+              <strong style="font-size: 1.02rem; color: #fbbf24;">We couldn’t confirm your submission</strong><br>
+              <span class="small" style="color: #cbd5e1;">Your message is still in the form.</span>
             </div>
           </div>
           <p class="small mb-2" style="color: #94a3b8; line-height: 1.5;">
-            An ad-blocker or network rule prevented automated background dispatch. Choose your client to transmit:
+            Try again or send your inquiry through one of these options.
           </p>
           <div class="d-flex flex-wrap gap-2 mt-2">
             <a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-danger px-3 py-2 font-weight-bold" style="border-radius: 6px;">

@@ -49,7 +49,7 @@
 
 | Suite / Tool | Core Architecture & Technology | Version | Live Demo | Repository |
 |---|---|---|---|---|
-| **AUTHENTIX Enterprise** | Native Burp Suite Montoya API: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/authentix-enterprise/) | [`authentix-enterprise`](https://github.com/pratik-khairnar-sec/authentix-enterprise) |
+| **AUTHENTIX** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | [🌐 Live Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/) | [`AuthentixBurp`](https://github.com/pratik-khairnar-sec/AuthentixBurp) |
 | **ReconForge** | Master Bug Bounty & VAPT Reconnaissance Operating System (30 Phases & 52,630+ Curated Dorks) | `v4.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
 | **Reflectra** | Context-aware DOM XSS scanner with Headless Chrome verification & zero false positives | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
 | **BlindStrike** | Latency-calibrated Time & Boolean Blind SQLi Framework with Interquartile Range (IQR) noise filtering | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
@@ -72,7 +72,6 @@
 | **ParamMatrix** | Automated hidden parameter discovery engine parsing JavaScript ASTs & testing hidden query inputs | `Private Repository` |
 | **CaptchaForge** | Anti-automation & CAPTCHA testing suite evaluating token reuse windows & validation bypass logic | `Private Repository` |
 | **dbhunt** | Database perimeter scanner detecting exposed or unauthenticated MongoDB, Redis, and PostgreSQL ports | `Private Repository` |
-  * Correlated **CDR/IPDR telecom intelligence** and transaction trails to locate compromised endpoints and assist in formal charge sheet preparation.
 
 ---
 

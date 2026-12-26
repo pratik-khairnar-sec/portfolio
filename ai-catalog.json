@@ -18,10 +18,10 @@
   ],
   "tools": [
     {
-      "name": "AUTHENTIX Enterprise v3.0.0",
+      "name": "AUTHENTIX v3.3.0",
       "type": "Burp Suite Montoya Extension",
-      "repository": "https://github.com/pratik-khairnar-sec/authentix-enterprise",
-      "demo": "https://pratik-khairnar-sec.github.io/authentix-enterprise/"
+      "repository": "https://github.com/pratik-khairnar-sec/AuthentixBurp",
+      "demo": "https://pratik-khairnar-sec.github.io/AuthentixBurp/"
     },
     {
       "name": "ReconForge v4.0",

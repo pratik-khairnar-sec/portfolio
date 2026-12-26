@@ -132,10 +132,10 @@ Pin these 4 links in your **Featured** section (Click `Add profile section` -> `
    * **Title:** `⚡ Official Cybersecurity Portfolio & Live Showcase`
    * **Description:** `Interactive showcase featuring live project suites, Web VAPT capabilities wheel, terminal simulator, and technical resume.`
 
-2. **Item 2 (Flagship Security Suite):**
-   * **URL:** `https://pratik-khairnar-sec.github.io/authentix-enterprise/`
-   * **Title:** `🛡️ AUTHENTIX Enterprise v3.0.0 — Burp Suite Montoya Security Suite`
-   * **Description:** `Enterprise authentication, IDOR/BOLA scanner and secret analysis suite for Burp Suite (Java 17/21 • 34 Invariants • 16 ATO Chains).`
+2. **Item 2 (Burp Suite Security Extension):**
+   * **URL:** `https://pratik-khairnar-sec.github.io/AuthentixBurp/`
+   * **Title:** `🛡️ AUTHENTIX v3.3.0 — Burp Suite Montoya API Extension`
+   * **Description:** `Pure authentication, IDOR/BOLA, and secret analysis extension for Burp Suite (Java 17/21 • 34 Invariants • 16 ATO Chains • SARIF 2.1.0).`
 
 3. **Item 3 (GitHub Profile):**
    * **URL:** `https://github.com/pratik-khairnar-sec`

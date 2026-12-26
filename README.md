@@ -49,7 +49,7 @@
 
 | Suite / Tool | Core Architecture & Technology | Version | Live Demo | Repository |
 |---|---|---|---|---|
-| **AUTHENTIX** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | [🌐 Live Catalog](https://pratik-khairnar-sec.github.io/AuthentixBurp/) | [`AuthentixBurp`](https://github.com/pratik-khairnar-sec/AuthentixBurp) |
+| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | [🌐 Live Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
 | **ReconForge** | Master Bug Bounty & VAPT Reconnaissance Operating System (30 Phases & 52,630+ Curated Dorks) | `v4.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
 | **Reflectra** | Context-aware DOM XSS scanner with Headless Chrome verification & zero false positives | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
 | **BlindStrike** | Latency-calibrated Time & Boolean Blind SQLi Framework with Interquartile Range (IQR) noise filtering | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |

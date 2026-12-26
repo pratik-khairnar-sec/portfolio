@@ -18,10 +18,10 @@
   ],
   "tools": [
     {
-      "name": "AUTHENTIX v3.3.0",
+      "name": "RoleTrace v3.4.0",
       "type": "Burp Suite Montoya Extension",
-      "repository": "https://github.com/pratik-khairnar-sec/AuthentixBurp",
-      "demo": "https://pratik-khairnar-sec.github.io/AuthentixBurp/"
+      "repository": "https://github.com/pratik-khairnar-sec/RoleTrace",
+      "demo": "https://pratik-khairnar-sec.github.io/RoleTrace/"
     },
     {
       "name": "ReconForge v4.0",

@@ -29,7 +29,7 @@ CEH v13-certified final-year B.Tech (Cyber Security & Forensics, Semester 6 GPA 
 ---
 
 ## PROJECTS — OFFENSIVE SECURITY TOOLING
-* **AUTHENTIX Enterprise v3.0.0 (Java 17/21, Montoya API):** Burp extension with asynchronous traffic analysis and a 3-way differential IDOR engine (Attacker, Victim, Admin) with soft-200 disambiguation; 34 deterministic invariants (OTP replay, session fixation, JWT alg:none/key confusion) chained into 16 account-takeover paths; live detection of 30+ credential patterns.
+* **RoleTrace v3.4.0 (Java 17/21, Montoya API):** Burp extension with asynchronous traffic analysis and a 3-way differential IDOR engine (Attacker, Victim, Admin) with soft-200 disambiguation; 34 deterministic invariants (OTP replay, session fixation, JWT alg:none/key confusion) chained into 16 account-takeover paths; live detection of 30+ credential patterns.
 * **TaintQL v2.0.0 (Python 3, Playwright):** GraphQL auditor parsing query ASTs for introspection exposure, depth limits and batching bypasses; intercepts client mutations at runtime; Burp proxy routing, JSON output, 27/27 pytest tests passing.
 * **BlindStrike v7.0.0 (Python 3):** Blind SQLi framework that baselines latency and filters network jitter using IQR bounds (Q3+1.5*IQR); multi-threaded time/boolean extraction on MySQL, PostgreSQL, MSSQL, Oracle and SQLite.
 * **Reflectra v7.0.0 (Python 3, Headless Chrome):** 2,600+ context-prioritised DOM XSS payloads (HTML, attribute, JavaScript) confirmed via headless dialog-event hooks (alert/prompt/confirm) to eliminate false positives.

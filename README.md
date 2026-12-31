@@ -60,19 +60,19 @@
 
 ---
 
-### 🔒 Proprietary & Internal Security Tooling (10+ Private Repositories)
+### 🔒 Proprietary & Internal Security Tooling (9 Private Repositories)
 
 | Suite / Tool | Core Architecture & Operational Focus | Classification |
 |---|---|---|
-| **RaceSentinel** | Single-packet HTTP/2 blast engine testing concurrency & atomic balance transfer race windows | `Private Repository` |
-| **WARSENTINEL** | Offensive threat intelligence, external C2 surface correlation, and automated listener fingerprinting | `Private Repository` |
-| **HyperSentry** | Continuous external attack surface monitor tracking live subdomain births & certificate log deltas | `Private Repository` |
-| **Invarauth** | Invariant-driven authorization testing suite modeling multi-tenant session states for RBAC bypass | `Private Repository` |
-| **p1auth** | P1 critical authentication analyzer auditing OAuth 2.0 / OIDC redirection & SAML assertion tampering | `Private Repository` |
-| **OriginUnmask** | WAF & CDN bypass engine identifying true backend origin IP addresses through historical DNS archives | `Private Repository` |
-| **ParamMatrix** | Automated hidden parameter discovery engine parsing JavaScript ASTs & testing hidden query inputs | `Private Repository` |
-| **CaptchaForge** | Anti-automation & CAPTCHA testing suite evaluating token reuse windows & validation bypass logic | `Private Repository` |
-| **dbhunt** | Database perimeter scanner detecting exposed or unauthenticated MongoDB, Redis, and PostgreSQL ports | `Private Repository` |
+| **AuthForge** | Unified authentication, authorization & multi-account BOLA/IDOR invariant verification suite | `Private Repository` |
+| **AttackSurfaceSuite** | Unified enterprise VAPT, cloud/edge & HTTP/2 concurrency audit suite | `Private Repository` |
+| **ReconGrid** | Autonomous OSINT, attack surface, origin IP & parameter mining platform | `Private Repository` |
+| **SecretSentry** | Client-side secret discovery, API security & cloud/AI key validation suite | `Private Repository` |
+| **SQLTaintTracer** | Second-order SQL injection & stored data flow tracer | `Private Repository` |
+| **DataExposureHunter** | Wire-level database exposure & unauthenticated cloud data store mapper | `Private Repository` |
+| **RepoMirror** | High-throughput concurrent GitHub organization & user repository cloning engine | `Private Repository` |
+| **SecurityKnowledgeHub** | Interactive security engineering workstations, handbooks & OSINT dork portal | `Private Repository` |
+| **CaptchaForge** | Anti-automation & CAPTCHA testing suite evaluating token reuse & validation logic | `Private Repository` |
 
 ---
 

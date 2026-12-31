@@ -18,31 +18,37 @@
   ],
   "tools": [
     {
-      "name": "RoleTrace v3.4.0",
+      "name": "RoleTrace v3.4.1",
       "type": "Burp Suite Montoya Extension",
       "repository": "https://github.com/pratik-khairnar-sec/RoleTrace",
       "demo": "https://pratik-khairnar-sec.github.io/RoleTrace/"
     },
     {
-      "name": "ReconForge v4.0",
+      "name": "ForensicForge v5.1.6",
+      "type": "Digital Forensics & Data Recovery Suite",
+      "repository": "https://github.com/pratik-khairnar-sec/ForensicForge",
+      "demo": "https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest"
+    },
+    {
+      "name": "ReconForge v5.0.0",
       "type": "Reconnaissance Framework",
-      "repository": "https://github.com/pratik-khairnar-sec/reconforge",
-      "demo": "https://pratik-khairnar-sec.github.io/reconforge/"
+      "repository": "https://github.com/pratik-khairnar-sec/ReconForge",
+      "demo": "https://pratik-khairnar-sec.github.io/ReconForge/"
     },
     {
-      "name": "Reflectra v7.0.0",
-      "type": "DOM XSS Auditing Engine",
-      "repository": "https://github.com/pratik-khairnar-sec/reflectra",
-      "demo": "https://pratik-khairnar-sec.github.io/reflectra/"
+      "name": "Reflectra v8.1.0",
+      "type": "Context-Aware XSS Auditing Engine",
+      "repository": "https://github.com/pratik-khairnar-sec/Reflectra",
+      "demo": "https://pratik-khairnar-sec.github.io/Reflectra/"
     },
     {
-      "name": "BlindStrike v7.0.0",
+      "name": "BlindStrike v8.0.0",
       "type": "Statistical Blind SQLi Engine",
-      "repository": "https://github.com/pratik-khairnar-sec/blindstrike",
-      "demo": "https://pratik-khairnar-sec.github.io/blindstrike/"
+      "repository": "https://github.com/pratik-khairnar-sec/BlindStrike",
+      "demo": "https://pratik-khairnar-sec.github.io/BlindStrike/"
     },
     {
-      "name": "Endpoint Hunter v10.0",
+      "name": "Endpoint Hunter v10.0.0",
       "type": "Chrome MV3 Extension",
       "repository": "https://github.com/pratik-khairnar-sec/endpoint-finder-extension",
       "demo": "https://pratik-khairnar-sec.github.io/endpoint-finder-extension/"
@@ -50,11 +56,11 @@
     {
       "name": "CORSair v3.0.0",
       "type": "CORS Vulnerability Scanner",
-      "repository": "https://github.com/pratik-khairnar-sec/corsair",
-      "demo": "https://pratik-khairnar-sec.github.io/corsair/"
+      "repository": "https://github.com/pratik-khairnar-sec/CORSair",
+      "demo": "https://pratik-khairnar-sec.github.io/CORSair/"
     },
     {
-      "name": "WaybackLens v1.0.0",
+      "name": "WaybackLens v2.0.0",
       "type": "Historical Archive Scanner",
       "repository": "https://github.com/pratik-khairnar-sec/wayback-lens",
       "demo": "https://pratik-khairnar-sec.github.io/wayback-lens/"

@@ -7,7 +7,7 @@
   <a href="https://pratikkhairnarsec.web.app/"><img src="https://img.shields.io/badge/Live%20Portfolio-pratikkhairnarsec.web.app-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio"></a>
   <a href="https://linkedin.com/in/pratik-khairnar-sec/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20%E2%86%92-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pratik.khairnar.sec@gmail.com"><img src="https://img.shields.io/badge/Direct%20Inquiry-Get%20in%20Touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/pratik-khairnar-sec"><img src="https://img.shields.io/badge/GitHub-20%2B%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/pratik-khairnar-sec"><img src="https://img.shields.io/badge/GitHub-10%20Public%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
@@ -49,13 +49,14 @@
 
 | Suite / Tool | Core Architecture & Technology | Version | Live Demo | Repository |
 |---|---|---|---|---|
-| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.3.0` | [🌐 Live Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
-| **ReconForge** | Master Bug Bounty & VAPT Reconnaissance Operating System (30 Phases & 52,630+ Curated Dorks) | `v4.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
-| **Reflectra** | Context-aware DOM XSS scanner with Headless Chrome verification & zero false positives | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
-| **BlindStrike** | Latency-calibrated Time & Boolean Blind SQLi Framework with Interquartile Range (IQR) noise filtering | `v7.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
-| **TaintQL** | GraphQL AST Security Auditor parsing query trees for introspection leaks & depth bypasses | `v2.0.0` | [🌐 Repository](https://github.com/pratik-khairnar-sec/TaintQL) | [`TaintQL`](https://github.com/pratik-khairnar-sec/TaintQL) |
+| **RoleTrace** | Pure Burp Suite Montoya API extension: 34 Invariants, 30+ Secret Rules, 16 ATO Chains (Java 17/21) | `v3.4.1` | [🌐 Live Catalog](https://pratik-khairnar-sec.github.io/RoleTrace/) | [`RoleTrace`](https://github.com/pratik-khairnar-sec/RoleTrace) |
+| **ForensicForge** | Digital forensics and data recovery suite (NTFS/FAT32/exFAT carving, safe repair & SHA-256 manifests) | `v5.1.6` | [📦 Latest Release](https://github.com/pratik-khairnar-sec/ForensicForge/releases/latest) | [`ForensicForge`](https://github.com/pratik-khairnar-sec/ForensicForge) |
+| **ReconForge** | Master Bug Bounty & VAPT Reconnaissance Operating System (30 Phases & 53,077+ Curated Dorks) | `v5.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/ReconForge/) | [`ReconForge`](https://github.com/pratik-khairnar-sec/ReconForge) |
+| **Reflectra** | Context-aware XSS scanner with Headless Chrome verification, ScopeGuard & SARIF reporting | `v8.1.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/Reflectra/) | [`Reflectra`](https://github.com/pratik-khairnar-sec/Reflectra) |
+| **BlindStrike** | Latency-calibrated Time & Boolean Blind SQLi Framework with Interquartile Range (IQR) noise filtering | `v8.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/BlindStrike/) | [`BlindStrike`](https://github.com/pratik-khairnar-sec/BlindStrike) |
+| **Endpoint Hunter** | Autonomous Chrome MV3 extension for client-side JS endpoint & parameter extraction | `v10.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/endpoint-finder-extension/) | [`endpoint-finder-extension`](https://github.com/pratik-khairnar-sec/endpoint-finder-extension) |
 | **CORSair** | Cross-Origin Resource Sharing security analyzer with Shannon entropy token leak detection | `v3.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/CORSair/) | [`CORSair`](https://github.com/pratik-khairnar-sec/CORSair) |
-| **WaybackLens** | High-performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v1.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
+| **WaybackLens** | High-performance Wayback Machine CDX Recon & Triage Chrome Extension (Manifest V3) | `v2.0.0` | [🌐 Live Demo](https://pratik-khairnar-sec.github.io/wayback-lens/) | [`wayback-lens`](https://github.com/pratik-khairnar-sec/wayback-lens) |
 
 ---
 
@@ -83,3 +84,5 @@
 - 💼 **LinkedIn Profile:** [linkedin.com/in/pratik-khairnar-sec](https://linkedin.com/in/pratik-khairnar-sec)
 - 🐙 **GitHub Organization:** [@pratik-khairnar-sec](https://github.com/pratik-khairnar-sec)
 - 🌐 **Interactive Showcase:** [pratikkhairnarsec.web.app](https://pratikkhairnarsec.web.app/)
+- ✍️ **Medium:** [pratikkhairnarsec.medium.com](https://pratikkhairnarsec.medium.com/)
+- 𝕏 **X:** [@PratikSec](https://x.com/PratikSec)

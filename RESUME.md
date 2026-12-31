@@ -29,10 +29,10 @@ CEH v13-certified final-year B.Tech (Cyber Security & Forensics, Semester 6 GPA 
 ---
 
 ## PROJECTS — OFFENSIVE SECURITY TOOLING
-* **RoleTrace v3.4.0 (Java 17/21, Montoya API):** Burp extension with asynchronous traffic analysis and a 3-way differential IDOR engine (Attacker, Victim, Admin) with soft-200 disambiguation; 34 deterministic invariants (OTP replay, session fixation, JWT alg:none/key confusion) chained into 16 account-takeover paths; live detection of 30+ credential patterns.
-* **TaintQL v2.0.0 (Python 3, Playwright):** GraphQL auditor parsing query ASTs for introspection exposure, depth limits and batching bypasses; intercepts client mutations at runtime; Burp proxy routing, JSON output, 27/27 pytest tests passing.
-* **BlindStrike v7.0.0 (Python 3):** Blind SQLi framework that baselines latency and filters network jitter using IQR bounds (Q3+1.5*IQR); multi-threaded time/boolean extraction on MySQL, PostgreSQL, MSSQL, Oracle and SQLite.
-* **Reflectra v7.0.0 (Python 3, Headless Chrome):** 2,600+ context-prioritised DOM XSS payloads (HTML, attribute, JavaScript) confirmed via headless dialog-event hooks (alert/prompt/confirm) to eliminate false positives.
+* **RoleTrace v3.4.1 (Java 17/21, Montoya API 2026.7):** Burp extension with asynchronous traffic analysis and a 3-way differential IDOR engine (Attacker, Victim, Admin) with soft-200 disambiguation; 34 deterministic invariants (OTP replay, session fixation, JWT alg:none/key confusion) chained into 16 account-takeover paths; live detection of 30+ credential patterns.
+* **ForensicForge v5.1.6 (Python 3):** Single-file digital forensics and data recovery suite for NTFS, FAT32, and exFAT carving with interrupted-read retries, safe repair, and SHA-256 case manifests.
+* **BlindStrike v8.0.0 (Python 3):** Blind SQLi framework that baselines latency and filters network jitter using IQR bounds (Q3+1.5*IQR) and interleaved A/B/A/B confirmation; multi-threaded time/boolean extraction on MySQL, PostgreSQL, MSSQL, Oracle and SQLite.
+* **Reflectra v8.1.0 (Python 3, Headless Chrome):** Context-prioritised XSS scanner with BFS route mining, ScopeGuard, hash-chained audit logs, SARIF reporting, and headless dialog-event confirmation to eliminate false positives.
 
 ---
 

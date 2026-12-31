@@ -35,7 +35,7 @@ I do not rely solely on automated scanners. My methodology is hands-on and manua
 🎯 WHAT I BRING TO YOUR SECURITY TEAM:
 • Manual Web VAPT: In-depth assessments benchmarked against OWASP Top 10 (2021) and WSTG v4.2. Specializing in high-severity business logic flaws, broken access control (BOLA/IDOR), multi-tenant privilege escalation, and auth bypasses.
 • API Security Testing: Deep authorization and session state security aligned with OWASP API Security Top 10 (2023) — identifying BOLA (API1), BFLA (API5), JWT signing flaws, and OAuth 2.0 flow bypasses.
-• Tooling & Extension Architecture: Author of RoleTrace v3.4.0 (native Burp Suite Montoya API extension in Java 17/21 with 34 state-machine invariants & 16 ATO attack chains), Reflectra v7.0.0 (DOM XSS engine), and BlindStrike v7.0.0 (IQR-calibrated SQLi).
+• Tooling & Extension Architecture: Author of RoleTrace v3.4.1 (native Burp Suite Montoya API 2026.7 extension in Java 17/21 with 34 state-machine invariants & 16 ATO attack chains), ForensicForge v5.1.6 (NTFS/FAT32/exFAT carving), Reflectra v8.1.0 (XSS engine), and BlindStrike v8.0.0 (IQR-calibrated SQLi).
 • Digital Forensics & Investigation: Evidence chain of custody, Wireshark packet dissection, CDR/IPDR telecom intelligence, and Indicator of Compromise (IOC) triage.
 
 📜 VERIFIED CREDENTIALS & ACADEMICS:
@@ -60,7 +60,25 @@ Actively seeking full-time roles as a VAPT Engineer, Web Application Penetration
 ## 📌 STEP 3: EXPERIENCE SECTION
 > Add these two positions exactly as formatted below. Tag the skills so they appear under each role.
 
-### Position 1: Web Penetration Tester
+### Position 1: Penetration Testing Intern (VAPT)
+* **Title:** `Penetration Testing Intern (VAPT)`
+* **Company:** `Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.`
+* **Employment Type:** `Internship`
+* **Location:** `Remote / India`
+* **Dates:** `Nov 2026 – Dec 2026`
+* **Description (Copy-paste):**
+```text
+• Performed manual testing of authorized web applications, APIs, and networks for OWASP Top 10 flaws: injection, broken authentication, access control (IDOR/BOLA), XSS, SSRF, and security misconfiguration.
+• Mapped attack surface and entry points using Nmap, Nessus/OpenVAS, OWASP ZAP, and Burp Suite.
+• Validated scanner findings, eliminated false positives, and proved impact with reproducible PoCs (Burp Suite, SQLMap, custom scripts); rated with CVSS v3.1, mapped to OWASP Top 10, and reported with remediation.
+• Supported senior testers, retested fixes to confirm closure, and operated strictly within scope and RoE.
+
+Key Skills: Web Application Penetration Testing, API Security, OWASP Top 10, Burp Suite, Nmap, Nessus, CVSS v3.1.
+```
+
+---
+
+### Position 2: Web Penetration Tester
 * **Title:** `Web Penetration Tester` (or `Web Application Penetration Tester`)
 * **Company:** `Independent Security Research`
 * **Employment Type:** `Internship` (or `Full-time`)
@@ -78,7 +96,7 @@ Key Skills: Web Application Penetration Testing, OWASP Top 10, REST API Security
 
 ---
 
-### Position 2: Cyber Crime & Digital Forensics Intern
+### Position 3: Cyber Crime & Digital Forensics Intern
 * **Title:** `Cyber Crime & Digital Forensics Intern`
 * **Company:** `Cyber Police Station, Nashik Police Commissionerate`
 * **Location:** `Nashik, Maharashtra, India`
@@ -134,17 +152,17 @@ Pin these 4 links in your **Featured** section (Click `Add profile section` -> `
 
 2. **Item 2 (Burp Suite Security Extension):**
    * **URL:** `https://pratik-khairnar-sec.github.io/RoleTrace/`
-   * **Title:** `🛡️ RoleTrace v3.4.0 — Burp Suite Montoya API Extension`
+   * **Title:** `🛡️ RoleTrace v3.4.1 — Burp Suite Montoya API Extension`
    * **Description:** `Pure authentication, IDOR/BOLA, and secret analysis extension for Burp Suite (Java 17/21 • 34 Invariants • 16 ATO Chains • SARIF 2.1.0).`
 
 3. **Item 3 (GitHub Profile):**
    * **URL:** `https://github.com/pratik-khairnar-sec`
-   * **Title:** `🐙 GitHub Open-Source Security Arsenal (7 Production Tools)`
-   * **Description:** `Production-ready offensive security tools including Reflectra (DOM XSS), BlindStrike (Blind SQLi), and ReconForge (30 Phases & 52k+ Dorks).`
+   * **Title:** `🐙 GitHub Open-Source Security Arsenal (9 Public Tools)`
+   * **Description:** `Production-ready offensive security & forensics tools including ForensicForge v5.1.6, Reflectra v8.1.0 (XSS), BlindStrike v8.0.0 (Blind SQLi), and ReconForge v5.0.0 (30 Phases & 53k+ Dorks).`
 
 4. **Item 4 (Medium Whitepaper):**
-   * **URL:** `https://pratik-khairnar-sec.medium.com/reconforge-v3-automating-33-phases-of-bug-bounty-reconnaissance-zero-install-13-600-search-7c0e353a709b`
-   * **Title:** `📖 Technical Whitepaper: ReconForge v3 Architecture Breakdown`
+   * **URL:** `https://pratikkhairnarsec.medium.com/reconforge-v3-automating-33-phases-of-bug-bounty-reconnaissance-zero-install-13-600-search-7c0e353a709b`
+   * **Title:** `📖 Technical Whitepaper: ReconForge Architecture Breakdown (Now v5.0.0)`
    * **Description:** `In-depth research paper on designing a zero-install client-side reconnaissance framework covering 30 offensive testing phases.`
 
 ---

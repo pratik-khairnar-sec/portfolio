@@ -13,7 +13,9 @@
    `VAPT Engineer | Web App Penetration Tester | CEH v13 & CCNA Certified | OWASP Top 10 • API Security (BOLA/IDOR) • Burp Suite Pro | Cyber Police Intern & Security Tool Architect | Immediate Joining`
 2. **About Section:**  
    Full 2,426-character master narrative detailing manual testing methodology, zero-false-positive IQR filtering, verified EC-Council CEH v13 credentials, commercial Offensive Security Lab VAPT achievements, Cyber Police forensics, and direct contact details.
-3. **Experience 1 (Commercial):**  
+3. **Experience (Latest — CWIL):**  
+   `Penetration Testing Intern (VAPT)` at `Cyber Warfare Intelligence Lab (OPC) Pvt. Ltd.` *(Nov 2026 – Dec 2026)* covering manual Web, API, and Network VAPT aligned with OWASP Top 10 & CVSS v3.1.
+4. **Experience (Commercial):**  
    `Web Penetration Tester` at `Independent Security Research` *(Remote • Jun 2025 – Oct 2025)* with 4 technical STAR-methodology bullets covering OWASP Top 10, BOLA/IDOR, CVSS v3.1 scoring, and closure retesting.
 4. **Experience 2 (Law Enforcement):**  
    `Cyber Crime & Digital Forensics Intern` at `Cyber Police Station, Nashik Police Commissionerate` *(On-site • Jan 2026 – May 2026)* covering 15+ live cybercrime investigations, chain of custody, Wireshark PCAP triage, and CDR/IPDR telecom intelligence.
@@ -69,9 +71,10 @@ CEH v13 Certified VAPT & AppSec Engineer | Author of RoleTrace (Burp Suite Monto
 I am a Certified Ethical Hacker (CEH v13) and Offensive Security Engineer specializing in manual Web Application Penetration Testing (Web VAPT) and REST API authorization auditing (BOLA/IDOR).
 
 I build production-grade security tools and Burp Suite extensions:
-• RoleTrace v3.4.0: Burp Suite Montoya API suite with 34 state-machine invariants & 16 ATO attack chains.
-• Reflectra v7.0.0: Context-aware XSS engine with headless Chrome PoC verification.
-• BlindStrike v7.0.0: Latency-calibrated Time/Boolean Blind SQLi framework.
+• RoleTrace v3.4.1: Burp Suite Montoya API 2026.7 suite with 34 state-machine invariants & 16 ATO attack chains.
+• ForensicForge v5.1.6: Single-file NTFS/FAT32/exFAT carving and SHA-256 evidentiary manifests.
+• Reflectra v8.1.0: Context-aware XSS engine with headless Chrome PoC verification.
+• BlindStrike v8.0.0: Latency-calibrated Time/Boolean Blind SQLi framework.
 
 Previous Experience:
 • Offensive Security Tool Architect & Researcher (Commercial Web VAPT & CVSS v3.1 reporting)
@@ -100,7 +103,7 @@ As a Certified Ethical Hacker (CEH v13, EC-Council Exam ID: ECC8042517936) pursu
 
 During my tenure as a Offensive Security Tool Architect & Researcher, I conducted comprehensive vulnerability assessments across client applications, uncovering and remediating high-severity Broken Object Level Authorization (BOLA/IDOR), OAuth 2.0 bypasses, and Blind SQL injection vulnerabilities benchmarked against OWASP WSTG v4.2 and CVSS v3.1 standards. Additionally, my internship at the Cyber Police Station, Nashik Police Commissionerate gave me deep experience investigating 15+ live cybercrime cases using Wireshark network dissection and digital forensics protocols.
 
-Beyond testing, I actively develop offensive security frameworks, including RoleTrace v3.4.0 (a native Burp Suite Montoya API extension) and ReconForge v4.0 (a 30-phase reconnaissance workspace).
+Beyond testing, I actively develop offensive security frameworks, including RoleTrace v3.4.1 (a native Burp Suite Montoya API extension) and ReconForge v5.0.0 (a 30-phase reconnaissance workspace).
 
 I am available for Immediate Joining and would welcome the opportunity to discuss how my offensive skillset and verifiable testing methodologies can protect your applications.
 
